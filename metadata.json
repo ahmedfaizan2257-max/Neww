@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI Sales Suite",
+  "description": "Full-stack AI Sales Assistant for lead capture, scoring, and real-time CRM integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
